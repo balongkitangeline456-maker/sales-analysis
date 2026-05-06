@@ -1,0 +1,6 @@
+date,customer,product,quantity,price
+2026-01-01,Customer A,Internet Plan,1,999
+2026-01-02,Customer B,Cable Plan,1,799
+2026-01-03,Customer C,Installation Fee,1,500
+2026-01-04,Customer A,Internet Plan,1,999
+2026-01-05,Customer D,Cable Plan,2,799
